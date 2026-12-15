@@ -6,7 +6,7 @@ on:
 jobs:
   release:
     name: check version, and release
-    runs-on: macos-latest
+    runs-on: blacksmith-6vcpu-macos-26
     steps:
     - name: checkout
       uses: actions/checkout@v2
